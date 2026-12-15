@@ -1,4 +1,4 @@
-::root{--bg:#eef3ff;--bg2:#fdf1f7;
+:root{--bg:#eef3ff;--bg2:#fdf1f7;
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Manrope,system-ui,sans-serif}
